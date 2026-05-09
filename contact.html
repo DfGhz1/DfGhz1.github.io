@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak — Abdullah Daffa al Ghozi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div class="nav-flex">
+                <a href="index.html" class="logo">DAFFA.</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Utama</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="contact.html" class="active">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="contact-grid fade-up">
+            <div>
+                <h1>Hubungi <span class="serif">Langsung.</span></h1>
+                <p style="color: var(--text-muted); margin-bottom: 40px;">Saya terbuka untuk diskusi mengenai teknologi kesehatan, pengembangan web, atau peluang kerja sama profesional.</p>
+                
+                <div style="margin-bottom: 30px;">
+                    <span style="font-size: 0.75rem; font-weight: 800; color: var(--accent); text-transform: uppercase;">Nomor Telepon</span>
+                    <p style="font-size: 1.5rem; font-weight: 600;">0815 7468 0908</p>
+                </div>
+                <div>
+                    <span style="font-size: 0.75rem; font-weight: 800; color: var(--accent); text-transform: uppercase;">Email Resmi</span>
+                    <p style="font-size: 1.5rem; font-weight: 600;">daffaghazi17@gmail.com</p>
+                </div>
+            </div>
+
+            <div>
+                <form onsubmit="alert('Pesan Anda telah terkirim.'); return false;">
+                    <div class="form-field">
+                        <label style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase;">Nama Anda</label>
+                        <input type="text" placeholder="Tuliskan nama lengkap..." required>
+                    </div>
+                    <div class="form-field">
+                        <label style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase;">Email Anda</label>
+                        <input type="email" placeholder="nama@email.com" required>
+                    </div>
+                    <div class="form-field">
+                        <label style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase;">Pesan</label>
+                        <textarea rows="4" placeholder="Apa yang ingin Anda bicarakan?"></textarea>
+                    </div>
+                    <button type="submit">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Abdullah Daffa Al Ghozi. Universitas Halim Sanusi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
